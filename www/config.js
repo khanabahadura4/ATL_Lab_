@@ -3,7 +3,7 @@
 // ============================================================
 const APP_CONFIG = {
   // আপনার Google Apps Script deploy লিংক (doGet endpoint)
-  API_URL: "https://script.google.com/macros/s/AKfycbyZonxQXddjrdO8WRnCBinrIAS-QyAhCo5a15yYiO4Omz_K8XNm_abnQZJAnIEuOhk-/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbwqvT-4xpI3P0I4IfRFF_OTFqz6I6XqX-S6aA0CEuAl0vAoelj9EYcowskEwPWGQAcw/exec,
 
   // অ্যাপ সম্পর্কে / নির্মাতার তথ্য (About পেজে দেখাবে)
   ABOUT: {
