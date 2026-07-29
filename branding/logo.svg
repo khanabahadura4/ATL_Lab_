@@ -1,0 +1,56 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8e063"/>
+      <stop offset="45%" stop-color="#26a65b"/>
+      <stop offset="100%" stop-color="#0b6e4f"/>
+    </linearGradient>
+    <linearGradient id="flaskGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#eafff2" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eaffb0"/>
+      <stop offset="100%" stop-color="#7ee08a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#04351f" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#glow)"/>
+
+  <!-- Fabric roll (bottom, subtle) -->
+  <g opacity="0.9">
+    <rect x="118" y="360" width="276" height="34" rx="17" fill="#ffffff" opacity="0.18"/>
+    <rect x="118" y="360" width="276" height="10" rx="5" fill="#ffffff" opacity="0.32"/>
+  </g>
+
+  <!-- Test tube / flask group -->
+  <g filter="url(#softShadow)">
+    <!-- flask neck -->
+    <rect x="236" y="96" width="40" height="86" rx="10" fill="url(#flaskGrad)"/>
+    <!-- flask body (conical) -->
+    <path d="M226 168 L286 168 L332 300 A96 96 0 1 1 180 300 Z" fill="url(#flaskGrad)"/>
+    <!-- liquid fill -->
+    <path d="M197 268 A96 96 0 0 0 315 268 L332 300 A96 96 0 1 1 180 300 Z" fill="url(#liquidGrad)"/>
+    <!-- neck rim -->
+    <rect x="228" y="88" width="56" height="16" rx="8" fill="#ffffff"/>
+    <!-- bubbles -->
+    <circle cx="238" cy="252" r="8" fill="#ffffff" opacity="0.55"/>
+    <circle cx="268" cy="276" r="11" fill="#ffffff" opacity="0.4"/>
+    <circle cx="282" cy="238" r="6" fill="#ffffff" opacity="0.5"/>
+  </g>
+
+  <!-- Checkmark badge (bottom-right) -->
+  <g filter="url(#softShadow)">
+    <circle cx="368" cy="352" r="46" fill="#ffffff"/>
+    <path d="M348 352 L362 366 L390 336" stroke="#1a9c56" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

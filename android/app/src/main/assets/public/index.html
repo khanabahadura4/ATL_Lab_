@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Lab Result Live</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button id="aboutBtn" class="icon-btn" title="About">ℹ️</button>
+    <h1 class="app-title">Lab Result Live</h1>
+    <button id="themeBtn" class="icon-btn" title="Theme">🌙</button>
+  </header>
+
+  <!-- Search -->
+  <div class="search-wrap">
+    <input id="searchInput" type="text" placeholder="Batch No / Buyer / ATL Number দিয়ে খুঁজুন..." />
+    <button id="searchClear" class="clear-btn" style="display:none">✕</button>
+  </div>
+
+  <!-- Status / info line -->
+  <div id="statusLine" class="status-line">লোড হচ্ছে...</div>
+
+  <!-- List -->
+  <main id="listContainer" class="list-container"></main>
+
+  <!-- Pagination (শুধু লিস্ট মোডে দেখাবে, সার্চের সময় না) -->
+  <div id="paginationBar" class="pagination-bar hidden">
+    <button id="prevPageBtn" class="page-btn">◀ আগের</button>
+    <span id="pageIndicator" class="page-indicator">Page 1</span>
+    <button id="nextPageBtn" class="page-btn">পরের ▶</button>
+  </div>
+
+  <!-- Pull-to-refresh style manual refresh button -->
+  <button id="refreshBtn" class="fab" title="Refresh">⟳</button>
+
+</div>
+
+<!-- Detail Modal -->
+<div id="detailModal" class="modal hidden">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2 id="detailTitle">Batch Detail</h2>
+      <button id="closeDetail" class="icon-btn">✕</button>
+    </div>
+    <div id="detailBody" class="modal-body"></div>
+    <div class="modal-footer">
+      <button id="shareWhatsapp" class="whatsapp-btn">📲 WhatsApp এ শেয়ার করুন</button>
+    </div>
+  </div>
+</div>
+
+<!-- About Modal -->
+<div id="aboutModal" class="modal hidden">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2>About</h2>
+      <button id="closeAbout" class="icon-btn">✕</button>
+    </div>
+    <div id="aboutBody" class="modal-body about-body"></div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
